@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: django-structlog
-  version: 11.0.0
+  version: "12.0.0"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 4ec327f669543b05941c5a1ba7881e9a400493a0098d71a5dce0fc7b0ce97558
+  sha256: 560553d1240fbdc96a1e944ba26fed786fd203c2cdf69f5b2dcea92f727a0c3a
 
 build:
   number: 0
